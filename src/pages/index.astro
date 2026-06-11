@@ -151,6 +151,63 @@ articles.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
     <div class="project-card reveal">
       <div class="project-header">
         <span class="project-num">projeto_002</span>
+        <span class="project-status status-done">Concluído</span>
+      </div>
+      <div class="project-body">
+        <h3 class="project-title">FireWatch — Detecção Inteligente de Incêndios Florestais</h3>
+        <p class="project-desc">Plataforma serverless de monitoramento de incêndios em tempo real para o Brasil, integrando dados satelitais da NASA e INPE com visão computacional (YOLO v8) sobre infraestrutura AWS 100% serverless.</p>
+        <div class="project-meta">
+          <div class="meta-row">
+            <span class="meta-key">Problema</span>
+            <span class="meta-val">O Brasil perde de 2 a 4 horas entre a ignição de um foco e a notificação das autoridades. O FireWatch fecha essa janela com processamento automático a cada 15 minutos e alertas diretos para Bombeiros, IBAMA e Defesa Civil.</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-key">Papel</span>
+            <span class="meta-val">AI &amp; Cloud Engineer — FIAP Global Solution 2026 (equipe de 3 desenvolvedores).</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-key">Arquitetura</span>
+            <span class="meta-val">AWS 100% serverless (Lambda em Docker, S3, DynamoDB, SNS, EventBridge, API Gateway, ECR) provisionada via Terraform. Dashboard React + Leaflet exibindo os focos em tempo real.</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-key">Pipeline IA</span>
+            <span class="meta-val">Pipeline híbrida: focos de calor da NASA FIRMS (VIIRS/MODIS) como ground-truth satelital + modelo YOLO v8n para detectar focos, fumaça e áreas queimadas em imagens RGB de câmeras e drones.</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-key">Métricas</span>
+            <span class="meta-val">
+              <div class="metric-pills">
+                <span class="metric-pill">mAP50: 0.902</span>
+                <span class="metric-pill">Ciclo: 15 min</span>
+                <span class="metric-pill">TTL: 90 dias</span>
+              </div>
+            </span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-key">Stack</span>
+            <span class="meta-val">
+              <div class="metric-pills">
+                <span class="metric-pill">Python</span>
+                <span class="metric-pill">YOLOv8</span>
+                <span class="metric-pill">AWS Lambda</span>
+                <span class="metric-pill">Terraform</span>
+                <span class="metric-pill">Docker</span>
+                <span class="metric-pill">React</span>
+                <span class="metric-pill">Leaflet</span>
+              </div>
+            </span>
+          </div>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/GeanDeAraujo/GS2-FIREWATCH-TIAR-2026" target="_blank" class="link-btn link-btn-code">↗ GitHub</a>
+          <a href="https://youtu.be/E8FmLR6rnBI" target="_blank" class="link-btn link-btn-demo">▶ Ver Demo</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card reveal">
+      <div class="project-header">
+        <span class="project-num">projeto_003</span>
         <span class="project-status status-wip">Em andamento</span>
       </div>
       <div class="project-body">
@@ -189,7 +246,7 @@ articles.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 
     <div class="project-card reveal" style="border-style:dashed;opacity:.6">
       <div class="project-header">
-        <span class="project-num">projeto_003</span>
+        <span class="project-num">projeto_004</span>
         <span class="project-status status-wip">Em breve</span>
       </div>
       <div class="project-body">
@@ -270,6 +327,21 @@ articles.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
       <div class="video-info">
         <p class="video-title">Totem Inteligente - Visão & Back-end</p>
         <p class="video-desc-small">Mergulho profundo na construção da API e funcionamento da telemetria de IoT.</p>
+      </div>
+    </div>
+
+    <div class="video-card reveal">
+      <div class="video-embed-wrap">
+        <iframe
+          src="https://www.youtube.com/embed/E8FmLR6rnBI?rel=0&modestbranding=1"
+          title="Demo: FireWatch — Detecção de Incêndios Florestais"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+      <div class="video-info">
+        <p class="video-title">FireWatch - Detecção de Incêndios</p>
+        <p class="video-desc-small">Pipeline híbrida com NASA FIRMS e YOLO v8 sobre AWS serverless, com dashboard React + Leaflet em tempo real.</p>
       </div>
     </div>
 
