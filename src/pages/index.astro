@@ -208,6 +208,54 @@ articles.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
     <div class="project-card reveal">
       <div class="project-header">
         <span class="project-num">projeto_003</span>
+        <span class="project-status status-done">Em produção</span>
+      </div>
+      <div class="project-body">
+        <h3 class="project-title">Leads IA — Atendente de WhatsApp com IA (n8n)</h3>
+        <p class="project-desc">Automação que qualifica e atende leads de WhatsApp 24/7 com um agente de IA — do primeiro "oi" ao agendamento — registrando tudo no CRM sozinho. Construída em n8n Cloud para a clínica-demo Vitalle.</p>
+        <div class="project-meta">
+          <div class="meta-row">
+            <span class="meta-key">Problema</span>
+            <span class="meta-val">De 30% a 50% dos leads chegam à noite ou no fim de semana e só são respondidos no dia seguinte — quando o concorrente já respondeu. Responder em minutos, e não em horas, é o que decide a venda. O agente responde em segundos, 24/7.</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-key">Papel</span>
+            <span class="meta-val">AI &amp; Automation Engineer — projeto autoral de ponta a ponta (produto, arquitetura, prompt e operação).</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-key">Arquitetura</span>
+            <span class="meta-val">Dois workflows n8n: uma triagem single-turn (classifica o lead em Quente/Morno/Frio e dispara a ação certa) e um AI Agent conversacional com memória por lead, atendendo em dois canais — chat e WhatsApp real via webhook Twilio. Mais 3 rotinas agendadas: relatório semanal ao dono, lembrete anti no-show e reengajamento da base parada.</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-key">Pipeline IA</span>
+            <span class="meta-val">Gemini 2.5 Flash com function calling: o próprio agente decide quando registrar o lead no CRM (Google Sheets), agendar no Google Calendar e avisar o dono no WhatsApp. Prompt com contexto dinâmico (data/hora, nome, telefone e canal do lead) e regras que impedem dado-lixo no CRM.</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-key">Confiabilidade</span>
+            <span class="meta-val">Retry no modelo e no envio, mais saída de erro do agente para uma resposta de emergência ao lead e um alerta ao dono — se a IA falhar, nenhuma conversa fica sem resposta.</span>
+          </div>
+          <div class="meta-row">
+            <span class="meta-key">Stack</span>
+            <span class="meta-val">
+              <div class="metric-pills">
+                <span class="metric-pill">n8n</span>
+                <span class="metric-pill">Google Gemini</span>
+                <span class="metric-pill">AI Agents</span>
+                <span class="metric-pill">Function Calling</span>
+                <span class="metric-pill">Twilio WhatsApp</span>
+                <span class="metric-pill">Google Sheets</span>
+                <span class="metric-pill">Google Calendar</span>
+                <span class="metric-pill">Webhooks</span>
+              </div>
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card reveal">
+      <div class="project-header">
+        <span class="project-num">projeto_004</span>
         <span class="project-status status-wip">Em andamento</span>
       </div>
       <div class="project-body">
@@ -246,7 +294,7 @@ articles.sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 
     <div class="project-card reveal" style="border-style:dashed;opacity:.6">
       <div class="project-header">
-        <span class="project-num">projeto_004</span>
+        <span class="project-num">projeto_005</span>
         <span class="project-status status-wip">Em breve</span>
       </div>
       <div class="project-body">
